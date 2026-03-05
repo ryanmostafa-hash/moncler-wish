@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Kundvagn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="displayCart()">
+
+<header>
+    <h1>Din Kundvagn</h1>
+    <a href="index.html">← Fortsätt handla</a>
+</header>
+
+<section class="cart">
+    <div id="cart-items"></div>
+    <h2 id="total"></h2>
+    <button onclick="goToCheckout()">Gå till betalning</button>
+    <button onclick="clearCart()" class="remove-all">Rensa kundvagn</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
