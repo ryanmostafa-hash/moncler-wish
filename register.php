@@ -2,7 +2,7 @@
 
 $conn = new mysqli("localhost", "ryan" , "_Albinbög1" , "nour");
 
-if ($_SERVER["REQUEST_METHOD"] == "post") {
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // om det är en POST request
     $username = $_POST ["username"];
     $password = $_POST["password"];
